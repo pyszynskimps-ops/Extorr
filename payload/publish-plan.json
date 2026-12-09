@@ -1,0 +1,26 @@
+[
+  {
+    "key": "torrent-player",
+    "version": "2.69",
+    "tag": "torrent-player-v2.69",
+    "title": "Torrent Player",
+    "assets": [
+      {
+        "name": "torrent-player-v2.69-android-tv-armeabi-v7a.apk",
+        "path": "torrent-player-v2.69-android-tv-armeabi-v7a.apk",
+        "size": 17492449,
+        "sha256": "9226d03c15d017944f14ea4fdeb07cfa46e3f80c3b2fac99304daa91957cdda1",
+        "abi": "armeabi-v7a"
+      },
+      {
+        "name": "torrent-player-v2.69-android-mobile-arm64-v8a.apk",
+        "path": "torrent-player-v2.69-android-mobile-arm64-v8a.apk",
+        "size": 21841234,
+        "sha256": "e4081f0f4102344c1ef9abae6e7c196bef7a685928a3b8d4decaf9e4356d56ec",
+        "abi": "arm64-v8a"
+      }
+    ],
+    "checksums": "SHA256SUMS-v2.69",
+    "notes": "RELEASE-NOTES-v2.69.md"
+  }
+]
