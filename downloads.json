@@ -44,28 +44,28 @@
       }
     },
     "torrent-player": {
-      "version": "2.69",
-      "release_url": "https://github.com/pyszynskimps-ops/Extorr/releases/tag/torrent-player-v2.69",
+      "version": "2.70",
+      "release_url": "https://github.com/pyszynskimps-ops/Extorr/releases/tag/torrent-player-v2.70",
       "prerelease": true,
       "assets": {
         "tv": {
-          "url": "https://github.com/pyszynskimps-ops/Extorr/releases/download/torrent-player-v2.69/torrent-player-v2.69-android-tv-armeabi-v7a.apk",
-          "filename": "torrent-player-v2.69-android-tv-armeabi-v7a.apk",
+          "url": "https://github.com/pyszynskimps-ops/Extorr/releases/download/torrent-player-v2.70/torrent-player-v2.70-android-tv-armeabi-v7a.apk",
+          "filename": "torrent-player-v2.70-android-tv-armeabi-v7a.apk",
           "abi": "armeabi-v7a",
-          "size": 17492449,
-          "sha256": "9226d03c15d017944f14ea4fdeb07cfa46e3f80c3b2fac99304daa91957cdda1"
+          "size": 17492444,
+          "sha256": "43c8e0fdc3382522d431a904ca937cd571baba82a6aa4466674bc61a0d016577"
         },
         "mobile": {
-          "url": "https://github.com/pyszynskimps-ops/Extorr/releases/download/torrent-player-v2.69/torrent-player-v2.69-android-mobile-arm64-v8a.apk",
-          "filename": "torrent-player-v2.69-android-mobile-arm64-v8a.apk",
+          "url": "https://github.com/pyszynskimps-ops/Extorr/releases/download/torrent-player-v2.70/torrent-player-v2.70-android-mobile-arm64-v8a.apk",
+          "filename": "torrent-player-v2.70-android-mobile-arm64-v8a.apk",
           "abi": "arm64-v8a",
-          "size": 21841234,
-          "sha256": "e4081f0f4102344c1ef9abae6e7c196bef7a685928a3b8d4decaf9e4356d56ec"
+          "size": 21841225,
+          "sha256": "98f1561d63ed9e18950218dfc4a8c7944df9dd0b3f2f9665e4d6b45ca7f999d9"
         }
       },
-      "published_at": "2026-12-09T11:54:29Z",
-      "updated_at": "2026-12-09T11:54:30Z"
+      "published_at": "2026-12-09T15:27:36Z",
+      "updated_at": "2026-12-09T15:27:37Z"
     }
   },
-  "updated_at": "2026-12-09T11:54:30Z"
+  "updated_at": "2026-12-09T15:27:37Z"
 }
